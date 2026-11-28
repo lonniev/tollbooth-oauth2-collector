@@ -78,30 +78,6 @@ redirect_uri = callback["url"]  # e.g., "https://oauth.tollbooth-dpyc.com"
 - **Short TTL** — expired codes are automatically cleaned up (600s)
 - **No secrets stored** — the collector never sees client credentials or tokens
 
-## Related Repositories
-
-| Repository | Description |
-|---|---|
-| [tollbooth-dpyc](https://github.com/lonniev/tollbooth-dpyc) | Python SDK for Tollbooth monetization |
-| [dpyc-community](https://github.com/lonniev/dpyc-community) | DPYC Social Contract registry and governance |
-| [dpyc-oracle](https://github.com/lonniev/dpyc-oracle) | Free community concierge — membership, governance, onboarding |
-| [tollbooth-authority](https://github.com/lonniev/tollbooth-authority) | Certification Authority MCP service |
-| [tollbooth-sample](https://github.com/lonniev/tollbooth-sample) | Reference Operator implementation / template |
-| [tollbooth-pricing-studio](https://github.com/lonniev/tollbooth-pricing-studio) | iOS pricing editor for Operators |
-| [cypher-mcp](https://github.com/lonniev/cypher-mcp) | Monetized graph answers — named Cypher over Neo4j/AuraDB |
-| [schwab-mcp](https://github.com/lonniev/schwab-mcp) | Schwab brokerage MCP server |
-| [thebrain-mcp](https://github.com/lonniev/thebrain-mcp) | Personal Brain knowledge-graph MCP server |
-| [excalibur-mcp](https://github.com/lonniev/excalibur-mcp) | X (Twitter) posting MCP server |
-| [taxsort-mcp](https://github.com/lonniev/taxsort-mcp) | Tax sorting and classification MCP server |
-| [optionality-mcp](https://github.com/lonniev/optionality-mcp) | Options analytics MCP server |
-| [goodearth-mcp](https://github.com/lonniev/goodearth-mcp) | Region-scoped farm climate analytics MCP server |
-| [beesknees-mcp](https://github.com/lonniev/beesknees-mcp) | The Bee's Knees multiplayer race MCP server |
-| [roastify-mcp](https://github.com/lonniev/roastify-mcp) | Roastify coffee catalog and packaging artwork MCP server |
-| [ChartRemotely-mcp](https://github.com/lonniev/ChartRemotely-mcp) | Desktop chart relay MCP server |
-| [tollbooth-web](https://github.com/lonniev/tollbooth-web) | Shared browser SDK for operator front ends |
-| [tollbooth-oauth2-collector](https://github.com/lonniev/tollbooth-oauth2-collector) | OAuth2 callback collector (Advocate) |
-| [tollbooth-shortlinks](https://github.com/lonniev/tollbooth-shortlinks) | URL shortener utility (Advocate) |
-
 <!-- dpyc-family -->
 ## Part of Tollbooth DPYC™
 
