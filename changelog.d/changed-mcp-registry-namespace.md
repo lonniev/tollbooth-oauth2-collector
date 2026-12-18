@@ -1,0 +1,1 @@
+- The Official MCP Registry name is now `com.tollbooth-dpyc/tollbooth-oauth2-collector`.

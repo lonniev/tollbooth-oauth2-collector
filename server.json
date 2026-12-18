@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.lonniev/tollbooth-oauth2-collector",
+  "name": "com.tollbooth-dpyc/tollbooth-oauth2-collector",
   "title": "OAuth2 Authorization Code Collector",
   "description": "OAuth2 callback collector for Tollbooth DPYC™ services — a free Advocate",
   "websiteUrl": "https://cafe.tollbooth-dpyc.com/products/oauth2-authorization-code-collector",
