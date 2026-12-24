@@ -312,3 +312,16 @@ class TestServiceStatus:
 
         result = await server.service_status()
         assert result["tollbooth_dpyc_version"] != "unknown"
+
+    @pytest.mark.asyncio
+    async def test_publishes_telemetry_snapshot_when_extra_is_installed(self):
+        """With tollbooth-dpyc[telemetry], service_status is the collect point:
+        telemetry_version 1 and a snapshot whose SDK path is live."""
+        import server
+
+        result = await server.service_status()
+        assert result["telemetry_version"] == 1
+        telemetry = result["telemetry"]
+        assert telemetry["enabled"] is True
+        assert "process" in telemetry
+        assert telemetry["process"]["rss_bytes"] > 0
