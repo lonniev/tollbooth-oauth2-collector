@@ -1527,7 +1527,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/bb/89/6df40b0c5fd9a1c30
 
 [[package]]
 name = "tollbooth-dpyc"
-version = "0.147.0"
+version = "0.150.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "coincurve" },
@@ -1535,9 +1535,9 @@ dependencies = [
     { name = "httpx" },
     { name = "pynostr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/65/fa/8b442cba961ad69f5cdba2aaba107a43747804483dcd77648e6dd961b875/tollbooth_dpyc-0.147.0.tar.gz", hash = "sha256:96f9f1009cc83ccff3f526fd35ba6252499f585bf84f0a32c926d57d0a6287ab", size = 3172127, upload-time = "2026-12-27T17:24:58.976Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/68/4081599f50147bf9ba194af15c0cad0fe79cf0fa9003f1042a1478888a8a/tollbooth_dpyc-0.150.0.tar.gz", hash = "sha256:544d5650b4547dc11a6f6ddc21f7704506bd792a7e262f1710727018913373b1", size = 3205103, upload-time = "2026-12-29T04:48:16.025Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/00/64/8df8b3243af7041742177380bc3cb109fc55f1f2682acaba38d59ce06462/tollbooth_dpyc-0.147.0-py3-none-any.whl", hash = "sha256:6d84e58f308f0fc29334ff14336cc59b595522ba120f85c93a3939d7c25ab1d0", size = 598949, upload-time = "2026-12-27T17:24:56.721Z" },
+    { url = "https://files.pythonhosted.org/packages/01/99/cdc8eb33ada0e87f5e66be0f14400c3b2cd9d07d73ea486427e9620cb1f3/tollbooth_dpyc-0.150.0-py3-none-any.whl", hash = "sha256:67fd1a72ecece83cea62c311261a0a94bdf7c031d23fd82f3603db39eaacbfb4", size = 622506, upload-time = "2026-12-29T04:48:13.799Z" },
 ]
 
 [package.optional-dependencies]
@@ -1572,7 +1572,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = ">=0.23.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.16.0" },
-    { name = "tollbooth-dpyc", extras = ["telemetry"], specifier = "==0.147.0" },
+    { name = "tollbooth-dpyc", extras = ["telemetry"], specifier = "==0.150.0" },
 ]
 provides-extras = ["dev"]
 
